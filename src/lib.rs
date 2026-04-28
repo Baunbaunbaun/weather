@@ -1,3 +1,7 @@
+pub mod forecast;
+pub mod helpers;
+pub mod history;
+
 use chrono::DateTime;
 use polars::prelude::*;
 use reqwest::Client;

@@ -1,0 +1,9 @@
+# Ignore Rust compiled binaries and downloaded data
+target/
+data/
+
+# Let cargo fmt handle Rust code
+*.rs
+
+# Ignore Git files
+.git/
